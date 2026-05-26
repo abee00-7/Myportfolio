@@ -1,0 +1,111 @@
+.review-form-section {
+  width: 100%;
+  min-height: 100vh;
+
+  background-color: #111827;
+
+  padding: 100px 8%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.review-form-title {
+  color: white;
+
+  font-size: 3.5rem;
+
+  margin-bottom: 50px;
+}
+
+.review-form {
+  width: 100%;
+  max-width: 700px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+.review-form input,
+.review-form textarea {
+  padding: 18px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  color: white;
+
+  font-size: 1rem;
+}
+
+.review-form textarea {
+  min-height: 180px;
+
+  resize: none;
+}
+
+.review-form button {
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #38bdf8;
+
+  color: black;
+
+  font-size: 1rem;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.review-form button:hover {
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .review-form-title {
+    font-size: 2.5rem;
+  }
+}
+.success-message {
+  margin-top: 30px;
+
+  padding: 18px 30px;
+
+  background: rgba(56, 189, 248, 0.15);
+
+  border: 1px solid #38bdf8;
+
+  color: white;
+
+  border-radius: 14px;
+
+  font-size: 1.1rem;
+
+  backdrop-filter: blur(10px);
+
+  animation: popup 0.4s ease;
+}
+
+@keyframes popup {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
